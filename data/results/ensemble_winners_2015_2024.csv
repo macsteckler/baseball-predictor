@@ -1,0 +1,19 @@
+Year,League,Predicted_Winner,Predicted_Prob,Predicted_WAR,Actual_Winner,Actual_Winner_Rank,Actual_Winner_Prob,Correct_Winner,In_Top3,In_Top5,In_Top10
+2015,AL,Mike Trout,,,Josh Donaldson,2.0,,0,1,1,1
+2015,NL,Bryce Harper,,,Bryce Harper,1.0,,1,1,1,1
+2016,AL,Mike Trout,,,Mike Trout,1.0,,1,1,1,1
+2016,NL,Kris Bryant,,,Kris Bryant,1.0,,1,1,1,1
+2017,AL,Jose Altuve,,,Jose Altuve,1.0,,1,1,1,1
+2017,NL,Kris Bryant,,,Giancarlo Stanton,2.0,,0,1,1,1
+2018,AL,Mookie Betts,,,Mookie Betts,1.0,,1,1,1,1
+2018,NL,Christian Yelich,,,Christian Yelich,1.0,,1,1,1,1
+2019,AL,Alex Bregman,,,Mike Trout,2.0,,0,1,1,1
+2019,NL,Cody Bellinger,,,Cody Bellinger,1.0,,1,1,1,1
+2021,AL,Jose Ramirez,,,,,,0,0,0,0
+2021,NL,Juan Soto,,,Bryce Harper,2.0,,0,1,1,1
+2022,AL,Aaron Judge,,,Aaron Judge,1.0,,1,1,1,1
+2022,NL,Nolan Arenado,,,Paul Goldschmidt,3.0,,0,1,1,1
+2023,AL,Shohei Ohtani,,,Shohei Ohtani,1.0,,1,1,1,1
+2023,NL,Ronald Acuna Jr.,,,Ronald Acuna Jr.,1.0,,1,1,1,1
+2024,AL,Aaron Judge,,,Aaron Judge,1.0,,1,1,1,1
+2024,NL,Shohei Ohtani,,,Shohei Ohtani,1.0,,1,1,1,1

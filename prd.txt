@@ -1,0 +1,466 @@
+# Product Requirements Document: MLB MVP Prediction Model
+
+## 1. Project Overview
+
+### 1.1 Purpose
+Build a machine learning model that analyzes historical MLB player statistics to predict MVP winners and vote shares for both hitters and pitchers. The model should identify which statistics are most predictive of MVP voting outcomes over the past 25 years.
+
+**Note:** While pitchers winning MVP is rare (last occurrence: Justin Verlander 2011 AL, Clayton Kershaw 2014 NL), they are eligible and occasionally finish in top 10 voting. The model must accommodate both player types.
+
+### 1.2 Target Users
+- Baseball team data analysts
+- Front office personnel
+- Scouts and player evaluation teams
+
+### 1.3 Success Criteria
+- Model accurately predicts MVP winner in the top 3 candidates at least 70% of the time
+- Clear identification of which statistics have the highest correlation with MVP voting
+- Interpretable results that can inform player evaluation and contract negotiations
+
+---
+
+## 2. Functional Requirements
+
+### 2.1 Data Collection Module
+
+**Requirements:**
+- Scrape or download MLB player statistics for the past 25 years (1999-2024)
+- Collect data for all qualified hitters each season (502+ plate appearances)
+- Collect data for all qualified pitchers each season (162+ innings pitched for starters, or significant relief appearances)
+- Gather MVP voting results including vote shares for top 10 finishers (including any pitchers)
+- Include team performance metrics
+
+**Data Sources:**
+- Primary: Baseball-Reference.com (free, reliable historical data)
+- Alternative: FanGraphs.com, Retrosheet
+- MVP Voting: Baseball-Reference MVP voting pages
+
+**Required Data Fields:**
+
+*Player Statistics (HITTERS):*
+- Basic: Player Name, Year, Team, Age, Games Played, Plate Appearances, Position
+- Traditional Stats: AVG, HR, RBI, R, H, 2B, 3B, SB, BB, SO
+- Advanced Metrics: WAR (bWAR and/or fWAR), OPS, OPS+, wRC+, wOBA
+- Defensive: Position, Defensive Runs Saved (if available)
+- Contextual: WPA (Win Probability Added), clutch stats
+
+*Player Statistics (PITCHERS):*
+- Basic: Player Name, Year, Team, Age, Games Played, Games Started, Innings Pitched
+- Traditional Stats: W, L, ERA, SO, BB, WHIP, Saves (for relievers), Complete Games, Shutouts
+- Advanced Metrics: WAR (bWAR and/or fWAR), ERA+, FIP, xFIP, K/9, BB/9, K/BB
+- Workload: Innings Pitched, Pitches Thrown (if available)
+- Contextual: WPA, Championship WPA, clutch performance
+
+*Team Statistics:*
+- Team Wins, Team Losses, Win Percentage
+- Division Finish (1st, 2nd, 3rd, etc.)
+- Playoff Appearance (Yes/No)
+- League (AL/NL)
+
+*MVP Voting Data:*
+- MVP Rank (1st through ~10th)
+- Vote Share (percentage of possible points received)
+- Binary Winner Flag (1 for winner, 0 for others)
+- Player Type Flag (Hitter or Pitcher)
+
+### 2.2 Data Processing Module
+
+**Requirements:**
+- Clean and validate all scraped data
+- Handle missing values appropriately
+- Normalize statistics across different eras if needed
+- Create derived features
+
+**Feature Engineering:**
+Create additional features that may predict MVP voting:
+
+*Universal Features (Both Hitters and Pitchers):*
+- League leader flags (binary: led league in WAR, primary stats)
+- Team success delta (team wins minus previous year wins)
+- Late-season performance (August/September stats if available)
+- Player type indicator (Hitter vs. Pitcher)
+- MVP narrative features (age for "breakout" or "twilight" seasons)
+
+*Hitter-Specific Features:*
+- "Round number" flags (30+ HR, 100+ RBI, .300+ AVG)
+- Triple crown contender (top 3 in AVG, HR, RBI)
+- Position group (IF, OF, C, DH)
+- 30-30 club (30 HR and 30 SB)
+- League leader flags for: HR, RBI, AVG, SB, OPS
+
+*Pitcher-Specific Features:*
+- "Round number" flags (200+ IP, 200+ SO, ERA < 2.50, 20+ Wins)
+- Triple crown contender (top 3 in W, ERA, SO)
+- Role (Starter vs. Reliever)
+- Workhorse indicator (240+ IP, 30+ starts)
+- League leader flags for: W, ERA, SO, WHIP, IP
+- Perfect game or no-hitter indicator (special achievement flag)
+
+### 2.3 Exploratory Data Analysis Module
+
+**Requirements:**
+- Generate correlation matrices showing relationship between stats and MVP voting
+- Create visualizations:
+  - Scatter plots of key stats vs. MVP vote share
+  - Distribution of MVP winners across positions
+  - Team wins vs. MVP probability
+  - Trend analysis over time (have voting patterns changed?)
+- Summary statistics for MVP winners vs. non-winners
+
+**Outputs:**
+- Jupyter notebook or HTML report with all visualizations
+- CSV file with correlation coefficients ranked by importance
+
+### 2.4 Model Development Module
+
+**Model Architecture Approach:**
+
+Given the different statistical profiles of hitters and pitchers, implement one of two strategies:
+
+**Strategy A: Unified Model (Recommended)**
+- Single model that includes a "player_type" feature (Hitter/Pitcher)
+- Use position-normalized statistics where possible (e.g., WAR works for both)
+- Create separate feature columns for hitter stats and pitcher stats (with nulls for the opposite type)
+- Model learns different importance weights for each player type
+
+**Strategy B: Separate Models**
+- Train one model exclusively for hitters
+- Train one model exclusively for pitchers  
+- Combine predictions for final MVP rankings
+- More interpretable but requires managing two model pipelines
+
+**Requirements:**
+Build and compare multiple models:
+
+**Model 1: Linear/Logistic Regression**
+- Purpose: Interpretability - which stats matter most?
+- Target Variable: Binary (MVP winner vs. non-winner) OR Vote Share (0-1)
+- Output: Coefficient weights showing feature importance
+- Use regularization (Ridge/Lasso) to prevent overfitting
+- If using unified model, include interaction terms between player_type and key stats
+
+**Model 2: Random Forest Classifier/Regressor**
+- Purpose: Capture non-linear relationships
+- Output: Feature importance scores
+- Hyperparameters to tune: n_estimators, max_depth, min_samples_split
+- Can naturally handle different player types in unified model
+
+**Model 3: Gradient Boosting (XGBoost or LightGBM)**
+- Purpose: Maximum predictive accuracy
+- Output: Feature importance and SHAP values for interpretability
+- Hyperparameters to tune: learning_rate, n_estimators, max_depth
+- Use SHAP analysis to understand pitcher vs. hitter prediction differences
+
+**Model Training Strategy:**
+- Use time-series cross-validation (NO random splitting)
+  - Example: Train on 1999-2015, validate on 2016-2018, test on 2019-2024
+  - OR: Rolling window approach (train on 5-year windows, predict next year)
+- Handle class imbalance:
+  - Option A: Predict vote share instead of binary winner (more data points)
+  - Option B: Use SMOTE or class weights for binary classification
+  - Option C: Predict top-5 finish instead of just winner
+- Special consideration: Pitchers are rare MVP winners - ensure model doesn't ignore them due to scarcity
+
+### 2.5 Model Evaluation Module
+
+**Metrics:**
+For Binary Classification (Winner/Not Winner):
+- Accuracy (top-k accuracy: is actual winner in predicted top 3?)
+- Precision, Recall, F1-Score
+- ROC-AUC
+
+For Regression (Vote Share):
+- RMSE (Root Mean Squared Error)
+- MAE (Mean Absolute Error)
+- R² Score
+- Spearman correlation (predicted rank vs. actual rank)
+
+**Outputs:**
+- Confusion matrix
+- Feature importance rankings from all models
+- Model comparison table
+- Year-by-year predictions vs. actuals for test period
+
+### 2.6 Prediction Module
+
+**Requirements:**
+- Function to input current season statistics and output MVP probabilities
+- Ability to run "what-if" scenarios (e.g., "if Player X hits 5 more HRs...")
+- Generate top 10 MVP candidates with predicted vote shares
+
+### 2.7 Reporting Module
+
+**Requirements:**
+Generate a final report including:
+- Executive summary of findings
+- Feature importance analysis: "Which stats matter most for MVP voting?"
+  - Separate analysis for hitters vs. pitchers
+  - Comparison: What makes a pitcher competitive for MVP vs. hitters?
+- Model performance comparison
+- Historical prediction accuracy
+- Analysis of pitcher MVP winners and near-winners (Verlander 2011, Kershaw 2014, etc.)
+- Recommendations for player evaluation based on findings
+
+---
+
+## 3. Technical Requirements
+
+### 3.1 Programming Language & Libraries
+**Language:** Python 3.8+
+
+**Required Libraries:**
+- Data Collection: `beautifulsoup4`, `requests`, `selenium` (if needed), `pybaseball` (optional helper library)
+- Data Processing: `pandas`, `numpy`
+- Visualization: `matplotlib`, `seaborn`, `plotly`
+- Machine Learning: `scikit-learn`, `xgboost`, `lightgbm`
+- Interpretability: `shap`
+- Notebook: `jupyter`
+
+### 3.2 Project Structure
+```
+mvp-prediction-model/
+│
+├── data/
+│   ├── raw/                    # Raw scraped data
+│   ├── processed/              # Cleaned and featured data
+│   └── results/                # Model outputs and predictions
+│
+├── notebooks/
+│   ├── 01_data_collection.ipynb
+│   ├── 02_eda.ipynb
+│   ├── 03_modeling.ipynb
+│   └── 04_results_analysis.ipynb
+│
+├── src/
+│   ├── data_collection.py      # Scraping functions
+│   ├── data_processing.py      # Cleaning and feature engineering
+│   ├── modeling.py             # Model training and evaluation
+│   ├── prediction.py           # Prediction functions
+│   └── utils.py                # Helper functions
+│
+├── models/                     # Saved model files
+│
+├── reports/
+│   ├── figures/                # Generated plots
+│   └── final_report.html       # Final analysis report
+│
+├── requirements.txt
+├── README.md
+└── config.yaml                 # Configuration file
+```
+
+### 3.3 Configuration File
+Create `config.yaml` with:
+- Year range for data collection
+- Minimum plate appearances threshold
+- Train/validation/test split years
+- Model hyperparameters
+- Feature lists (which stats to include/exclude)
+
+### 3.4 Code Quality
+- Include docstrings for all functions
+- Add error handling for data scraping failures
+- Include logging for long-running processes
+- Write unit tests for critical functions (optional but recommended)
+
+---
+
+## 4. Data Specifications
+
+### 4.1 Data Volume
+- Hitters: Approximately 25 years × 30 teams × 5 qualified hitters per team = ~3,750 player-seasons
+- Pitchers: Approximately 25 years × 30 teams × 3 qualified pitchers per team = ~2,250 player-seasons
+- **Total: ~6,000 player-seasons**
+- MVP voting data: 25 years × 2 leagues × 10 top finishers = 500 MVP candidate records (mix of hitters and pitchers)
+
+### 4.2 Data Quality Requirements
+- Handle players who played for multiple teams in one season
+- Address statistical outliers (e.g., shortened seasons, injuries)
+- Note: 2020 season was 60 games - may need special handling or exclusion
+
+### 4.3 Data Storage
+- Store raw data in CSV format
+- Store processed data with features in parquet or CSV
+- Store model objects using pickle or joblib
+
+---
+
+## 5. Deliverables
+
+### 5.1 Code Deliverables
+1. Complete Python project with all modules
+2. Jupyter notebooks with full analysis workflow
+3. requirements.txt for dependency management
+4. README.md with setup and usage instructions
+
+### 5.2 Data Deliverables
+1. Cleaned dataset with all player-seasons and features
+2. MVP voting dataset
+3. Feature importance rankings CSV
+
+### 5.3 Analysis Deliverables
+1. EDA report with visualizations
+2. Model comparison report
+3. Feature importance analysis showing which stats matter most for MVP voting
+4. Final predictions for most recent season(s)
+
+### 5.4 Documentation
+1. Technical documentation explaining:
+   - Data collection methodology
+   - Feature engineering rationale
+   - Model selection reasoning
+   - How to run predictions on new data
+2. Executive summary for non-technical stakeholders
+
+---
+
+## 6. Constraints and Assumptions
+
+### 6.1 Constraints
+- Data availability limited to publicly available sources
+- MVP voting is subjective and influenced by narrative/media coverage (not purely statistical)
+- Historical voting patterns may have changed over 25 years
+- No access to proprietary data sources
+
+### 6.2 Assumptions
+- Past MVP voting patterns are predictive of future voting
+- Publicly available statistics are sufficient for meaningful prediction
+- Voters primarily consider full-season statistics (not game-by-game narratives)
+- Team success is a major factor in MVP voting
+- Pitchers are evaluated differently than hitters but can still win MVP
+- WAR provides a comparable metric across hitters and pitchers
+
+### 6.3 Known Limitations
+- Model cannot account for:
+  - Media narratives and storylines
+  - Voter bias or preferences
+  - Clutch moments that don't show up in statistics
+  - Personal achievements (milestones, records broken)
+  - Historical bias against pitchers winning MVP (Cy Young Award exists as pitcher-specific recognition)
+- Missing data for some advanced metrics in earlier years
+- Small sample size of pitcher MVP winners (only 2 in past 25 years) makes pitcher predictions less reliable
+
+---
+
+## 7. Future Enhancements (Out of Scope for V1)
+
+- Real-time data updates during the season
+- Integration with team databases
+- Web dashboard for interactive predictions
+- Incorporation of advanced tracking data (Statcast)
+- Sentiment analysis of media coverage
+- Comparison with betting odds
+- Historical "what-if" analysis (e.g., if modern voters evaluated past seasons)
+
+---
+
+## 8. Success Metrics
+
+**Technical Metrics:**
+- Model achieves >70% accuracy in predicting actual MVP winner in top 3 candidates
+- R² > 0.6 for vote share prediction
+- Feature importance analysis clearly identifies top 5 most predictive statistics
+
+**Business Metrics:**
+- Model insights inform at least 2 actionable player evaluation decisions
+- Analysis is clear enough for non-technical executives to understand
+- Model can be run on new season data with <1 hour of manual work
+
+---
+
+## 9. Timeline Estimate
+
+- Week 1: Data collection and initial cleaning
+- Week 2: Feature engineering and EDA
+- Week 3: Model development and training
+- Week 4: Model evaluation, interpretation, and documentation
+
+**Total: 4-6 weeks for complete V1 delivery**
+
+---
+
+## 10. Getting Started (For AI Coding Assistant)
+
+**Step 1:** Set up the project structure as outlined in section 3.2
+
+**Step 2:** Install required libraries from requirements.txt
+
+**Step 3:** Begin with data collection (notebooks/01_data_collection.ipynb)
+- Start with Baseball-Reference.com scraping
+- Collect player stats for one year first to validate approach
+- Then scale to full 25-year dataset
+
+**Step 4:** Proceed through notebooks in order, building each module incrementally
+
+**Step 5:** Focus on regression analysis (as requested) to identify which stats are most predictive
+
+---
+
+## 11. Key Questions to Address in Analysis
+
+1. Which statistic has the highest correlation with MVP voting?
+2. How much does team success matter vs. individual performance?
+3. Has the importance of different statistics changed over time?
+4. Are traditional stats (HR, RBI, AVG) or advanced stats (WAR, wRC+) more predictive?
+5. Which positions have the best chance of winning MVP?
+6. Can we predict vote share more accurately than binary winner/loser?
+7. **What threshold of performance must a pitcher reach to be competitive for MVP?**
+8. **For pitchers: Are wins or ERA more predictive of MVP votes, or is it WAR?**
+9. **How has the likelihood of a pitcher winning MVP changed over time?**
+10. **What combination of team success + individual pitching stats creates MVP candidacy?**
+
+---
+
+## 12. Special Considerations: Pitcher MVP Candidates
+
+### 12.1 Historical Context
+While rare, pitchers can and do win MVP:
+- **Recent Winners:** Justin Verlander (2011 AL), Clayton Kershaw (2014 NL)
+- **Near Winners:** Pedro Martinez (1999, 2000), Randy Johnson (2001, 2002), Jake deGrom (2018)
+- **Pattern:** Usually requires dominant season (8+ WAR) + team success + weak hitter field
+
+### 12.2 Data Handling Strategy
+
+**Unified Dataset Approach:**
+Create a single dataset with columns for both hitter and pitcher stats:
+- Shared columns: Player_Name, Year, Team, League, WAR, WPA, Team_Wins, Player_Type
+- Hitter columns: AVG, HR, RBI, OPS+, etc. (null for pitchers)
+- Pitcher columns: ERA, W, SO, IP, FIP, etc. (null for hitters)
+
+**Model Training Considerations:**
+1. **Option A - Single Model with Player Type Feature:**
+   - Advantage: Learns relative importance of pitchers vs. hitters directly
+   - Implementation: Include "is_pitcher" binary feature
+   - Model learns: "pitcher with 8.0 WAR = hitter with 7.5 WAR" (example)
+
+2. **Option B - Separate Models:**
+   - Train separate models, normalize predictions to same scale
+   - Advantage: Cleaner feature importance for each group
+   - Disadvantage: More complex to maintain and compare
+
+**Recommended: Use Option A (unified model)** as it better reflects how actual MVP voting works (pitchers and hitters are compared directly).
+
+### 12.3 Pitcher-Specific Feature Importance
+
+When analyzing results, provide separate feature importance analysis:
+- "For hitters, the top 5 predictive stats are..."
+- "For pitchers, the top 5 predictive stats are..."
+- "Threshold analysis: A pitcher needs X WAR and Y ERA to be MVP-competitive"
+
+### 12.4 Expected Findings
+
+Based on historical analysis, expect to find:
+- **WAR threshold:** Pitchers typically need 7.5+ WAR to be seriously considered
+- **Team success:** Even more critical for pitchers (need playoff team)
+- **Traditional stats still matter:** Wins and ERA are likely more predictive than FIP for MVP voting
+- **Era effect:** Pitcher MVP winners have become even rarer since Cy Young Award gained prominence
+- **Weak hitter competition:** Pitchers often win when no hitter has a clearly dominant season
+
+---
+
+## 13. Contact & Questions
+
+For any clarification on requirements, prioritize:
+1. Interpretability over pure accuracy (we want to understand which stats matter)
+2. Regression analysis showing statistical significance of features
+3. Clear documentation for future use and updates

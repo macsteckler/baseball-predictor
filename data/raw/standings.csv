@@ -1,0 +1,541 @@
+Tm,W,L,W-L%,GB,Year
+New York Yankees,98,64,0.605,--,1999
+Boston Red Sox,94,68,0.58,4.0,1999
+Toronto Blue Jays,84,78,0.519,14.0,1999
+Baltimore Orioles,78,84,0.481,20.0,1999
+Tampa Bay Devil Rays,69,93,0.426,29.0,1999
+Cleveland Indians,97,65,0.599,--,1999
+Chicago White Sox,75,86,0.466,21.5,1999
+Detroit Tigers,69,92,0.429,27.5,1999
+Kansas City Royals,64,97,0.398,32.5,1999
+Minnesota Twins,63,97,0.394,33.0,1999
+Texas Rangers,95,67,0.586,--,1999
+Oakland Athletics,87,75,0.537,8.0,1999
+Seattle Mariners,79,83,0.488,16.0,1999
+Anaheim Angels,70,92,0.432,25.0,1999
+Atlanta Braves,103,59,0.636,--,1999
+New York Mets,97,66,0.595,6.5,1999
+Philadelphia Phillies,77,85,0.475,26.0,1999
+Montreal Expos,68,94,0.42,35.0,1999
+Florida Marlins,64,98,0.395,39.0,1999
+Houston Astros,97,65,0.599,--,1999
+Cincinnati Reds,96,67,0.589,1.5,1999
+Pittsburgh Pirates,78,83,0.484,18.5,1999
+St. Louis Cardinals,75,86,0.466,21.5,1999
+Milwaukee Brewers,74,87,0.46,22.5,1999
+Chicago Cubs,67,95,0.414,30.0,1999
+Arizona Diamondbacks,100,62,0.617,--,1999
+San Francisco Giants,86,76,0.531,14.0,1999
+Los Angeles Dodgers,77,85,0.475,23.0,1999
+San Diego Padres,74,88,0.457,26.0,1999
+Colorado Rockies,72,90,0.444,28.0,1999
+New York Yankees,87,74,0.54,--,2000
+Boston Red Sox,85,77,0.525,2.5,2000
+Toronto Blue Jays,83,79,0.512,4.5,2000
+Baltimore Orioles,74,88,0.457,13.5,2000
+Tampa Bay Devil Rays,69,92,0.429,18.0,2000
+Chicago White Sox,95,67,0.586,--,2000
+Cleveland Indians,90,72,0.556,5.0,2000
+Detroit Tigers,79,83,0.488,16.0,2000
+Kansas City Royals,77,85,0.475,18.0,2000
+Minnesota Twins,69,93,0.426,26.0,2000
+Oakland Athletics,91,70,0.565,--,2000
+Seattle Mariners,91,71,0.562,0.5,2000
+Anaheim Angels,82,80,0.506,9.5,2000
+Texas Rangers,71,91,0.438,20.5,2000
+Atlanta Braves,95,67,0.586,--,2000
+New York Mets,94,68,0.58,1.0,2000
+Florida Marlins,79,82,0.491,15.5,2000
+Montreal Expos,67,95,0.414,28.0,2000
+Philadelphia Phillies,65,97,0.401,30.0,2000
+St. Louis Cardinals,95,67,0.586,--,2000
+Cincinnati Reds,85,77,0.525,10.0,2000
+Milwaukee Brewers,73,89,0.451,22.0,2000
+Houston Astros,72,90,0.444,23.0,2000
+Pittsburgh Pirates,69,93,0.426,26.0,2000
+Chicago Cubs,65,97,0.401,30.0,2000
+San Francisco Giants,97,65,0.599,--,2000
+Los Angeles Dodgers,86,76,0.531,11.0,2000
+Arizona Diamondbacks,85,77,0.525,12.0,2000
+Colorado Rockies,82,80,0.506,15.0,2000
+San Diego Padres,76,86,0.469,21.0,2000
+New York Yankees,95,65,0.594,--,2001
+Boston Red Sox,82,79,0.509,13.5,2001
+Toronto Blue Jays,80,82,0.494,16.0,2001
+Baltimore Orioles,63,98,0.391,32.5,2001
+Tampa Bay Devil Rays,62,100,0.383,34.0,2001
+Cleveland Indians,91,71,0.562,--,2001
+Minnesota Twins,85,77,0.525,6.0,2001
+Chicago White Sox,83,79,0.512,8.0,2001
+Detroit Tigers,66,96,0.407,25.0,2001
+Kansas City Royals,65,97,0.401,26.0,2001
+Seattle Mariners,116,46,0.716,--,2001
+Oakland Athletics,102,60,0.63,14.0,2001
+Anaheim Angels,75,87,0.463,41.0,2001
+Texas Rangers,73,89,0.451,43.0,2001
+Atlanta Braves,88,74,0.543,--,2001
+Philadelphia Phillies,86,76,0.531,2.0,2001
+New York Mets,82,80,0.506,6.0,2001
+Florida Marlins,76,86,0.469,12.0,2001
+Montreal Expos,68,94,0.42,20.0,2001
+Houston Astros,93,69,0.574,--,2001
+St. Louis Cardinals,93,69,0.574,--,2001
+Chicago Cubs,88,74,0.543,5.0,2001
+Milwaukee Brewers,68,94,0.42,25.0,2001
+Cincinnati Reds,66,96,0.407,27.0,2001
+Pittsburgh Pirates,62,100,0.383,31.0,2001
+Arizona Diamondbacks,92,70,0.568,--,2001
+San Francisco Giants,90,72,0.556,2.0,2001
+Los Angeles Dodgers,86,76,0.531,6.0,2001
+San Diego Padres,79,83,0.488,13.0,2001
+Colorado Rockies,73,89,0.451,19.0,2001
+New York Yankees,103,58,0.64,--,2002
+Boston Red Sox,93,69,0.574,10.5,2002
+Toronto Blue Jays,78,84,0.481,25.5,2002
+Baltimore Orioles,67,95,0.414,36.5,2002
+Tampa Bay Devil Rays,55,106,0.342,48.0,2002
+Minnesota Twins,94,67,0.584,--,2002
+Chicago White Sox,81,81,0.5,13.5,2002
+Cleveland Indians,74,88,0.457,20.5,2002
+Kansas City Royals,62,100,0.383,32.5,2002
+Detroit Tigers,55,106,0.342,39.0,2002
+Oakland Athletics,103,59,0.636,--,2002
+Anaheim Angels,99,63,0.611,4.0,2002
+Seattle Mariners,93,69,0.574,10.0,2002
+Texas Rangers,72,90,0.444,31.0,2002
+Atlanta Braves,101,59,0.631,--,2002
+Montreal Expos,83,79,0.512,19.0,2002
+Philadelphia Phillies,80,81,0.497,21.5,2002
+Florida Marlins,79,83,0.488,23.0,2002
+New York Mets,75,86,0.466,26.5,2002
+St. Louis Cardinals,97,65,0.599,--,2002
+Houston Astros,84,78,0.519,13.0,2002
+Cincinnati Reds,78,84,0.481,19.0,2002
+Pittsburgh Pirates,72,89,0.447,24.5,2002
+Chicago Cubs,67,95,0.414,30.0,2002
+Milwaukee Brewers,56,106,0.346,41.0,2002
+Arizona Diamondbacks,98,64,0.605,--,2002
+San Francisco Giants,95,66,0.59,2.5,2002
+Los Angeles Dodgers,92,70,0.568,6.0,2002
+Colorado Rockies,73,89,0.451,25.0,2002
+San Diego Padres,66,96,0.407,32.0,2002
+New York Yankees,101,61,0.623,--,2003
+Boston Red Sox,95,67,0.586,6.0,2003
+Toronto Blue Jays,86,76,0.531,15.0,2003
+Baltimore Orioles,71,91,0.438,30.0,2003
+Tampa Bay Devil Rays,63,99,0.389,38.0,2003
+Minnesota Twins,90,72,0.556,--,2003
+Chicago White Sox,86,76,0.531,4.0,2003
+Kansas City Royals,83,79,0.512,7.0,2003
+Cleveland Indians,68,94,0.42,22.0,2003
+Detroit Tigers,43,119,0.265,47.0,2003
+Oakland Athletics,96,66,0.593,--,2003
+Seattle Mariners,93,69,0.574,3.0,2003
+Anaheim Angels,77,85,0.475,19.0,2003
+Texas Rangers,71,91,0.438,25.0,2003
+Atlanta Braves,101,61,0.623,--,2003
+Florida Marlins,91,71,0.562,10.0,2003
+Philadelphia Phillies,86,76,0.531,15.0,2003
+Montreal Expos,83,79,0.512,18.0,2003
+New York Mets,66,95,0.41,34.5,2003
+Chicago Cubs,88,74,0.543,--,2003
+Houston Astros,87,75,0.537,1.0,2003
+St. Louis Cardinals,85,77,0.525,3.0,2003
+Pittsburgh Pirates,75,87,0.463,13.0,2003
+Cincinnati Reds,69,93,0.426,19.0,2003
+Milwaukee Brewers,68,94,0.42,20.0,2003
+San Francisco Giants,100,61,0.621,--,2003
+Los Angeles Dodgers,85,77,0.525,15.5,2003
+Arizona Diamondbacks,84,78,0.519,16.5,2003
+Colorado Rockies,74,88,0.457,26.5,2003
+San Diego Padres,64,98,0.395,36.5,2003
+New York Yankees,101,61,0.623,--,2004
+Boston Red Sox,98,64,0.605,3.0,2004
+Baltimore Orioles,78,84,0.481,23.0,2004
+Tampa Bay Devil Rays,70,91,0.435,30.5,2004
+Toronto Blue Jays,67,94,0.416,33.5,2004
+Minnesota Twins,92,70,0.568,--,2004
+Chicago White Sox,83,79,0.512,9.0,2004
+Cleveland Indians,80,82,0.494,12.0,2004
+Detroit Tigers,72,90,0.444,20.0,2004
+Kansas City Royals,58,104,0.358,34.0,2004
+Anaheim Angels,92,70,0.568,--,2004
+Oakland Athletics,91,71,0.562,1.0,2004
+Texas Rangers,89,73,0.549,3.0,2004
+Seattle Mariners,63,99,0.389,29.0,2004
+Atlanta Braves,96,66,0.593,--,2004
+Philadelphia Phillies,86,76,0.531,10.0,2004
+Florida Marlins,83,79,0.512,13.0,2004
+New York Mets,71,91,0.438,25.0,2004
+Montreal Expos,67,95,0.414,29.0,2004
+St. Louis Cardinals,105,57,0.648,--,2004
+Houston Astros,92,70,0.568,13.0,2004
+Chicago Cubs,89,73,0.549,16.0,2004
+Cincinnati Reds,76,86,0.469,29.0,2004
+Pittsburgh Pirates,72,89,0.447,32.5,2004
+Milwaukee Brewers,67,94,0.416,37.5,2004
+Los Angeles Dodgers,93,69,0.574,--,2004
+San Francisco Giants,91,71,0.562,2.0,2004
+San Diego Padres,87,75,0.537,6.0,2004
+Colorado Rockies,68,94,0.42,25.0,2004
+Arizona Diamondbacks,51,111,0.315,42.0,2004
+New York Yankees,95,67,0.586,--,2005
+Boston Red Sox,95,67,0.586,--,2005
+Toronto Blue Jays,80,82,0.494,15.0,2005
+Baltimore Orioles,74,88,0.457,21.0,2005
+Tampa Bay Devil Rays,67,95,0.414,28.0,2005
+Chicago White Sox,99,63,0.611,--,2005
+Cleveland Indians,93,69,0.574,6.0,2005
+Minnesota Twins,83,79,0.512,16.0,2005
+Detroit Tigers,71,91,0.438,28.0,2005
+Kansas City Royals,56,106,0.346,43.0,2005
+Los Angeles Angels of Anaheim,95,67,0.586,--,2005
+Oakland Athletics,88,74,0.543,7.0,2005
+Texas Rangers,79,83,0.488,16.0,2005
+Seattle Mariners,69,93,0.426,26.0,2005
+Atlanta Braves,90,72,0.556,--,2005
+Philadelphia Phillies,88,74,0.543,2.0,2005
+Florida Marlins,83,79,0.512,7.0,2005
+New York Mets,83,79,0.512,7.0,2005
+Washington Nationals,81,81,0.5,9.0,2005
+St. Louis Cardinals,100,62,0.617,--,2005
+Houston Astros,89,73,0.549,11.0,2005
+Milwaukee Brewers,81,81,0.5,19.0,2005
+Chicago Cubs,79,83,0.488,21.0,2005
+Cincinnati Reds,73,89,0.451,27.0,2005
+Pittsburgh Pirates,67,95,0.414,33.0,2005
+San Diego Padres,82,80,0.506,--,2005
+Arizona Diamondbacks,77,85,0.475,5.0,2005
+San Francisco Giants,75,87,0.463,7.0,2005
+Los Angeles Dodgers,71,91,0.438,11.0,2005
+Colorado Rockies,67,95,0.414,15.0,2005
+New York Yankees,97,65,0.599,--,2006
+Toronto Blue Jays,87,75,0.537,10.0,2006
+Boston Red Sox,86,76,0.531,11.0,2006
+Baltimore Orioles,70,92,0.432,27.0,2006
+Tampa Bay Devil Rays,61,101,0.377,36.0,2006
+Minnesota Twins,96,66,0.593,--,2006
+Detroit Tigers,95,67,0.586,1.0,2006
+Chicago White Sox,90,72,0.556,6.0,2006
+Cleveland Indians,78,84,0.481,18.0,2006
+Kansas City Royals,62,100,0.383,34.0,2006
+Oakland Athletics,93,69,0.574,--,2006
+Los Angeles Angels of Anaheim,89,73,0.549,4.0,2006
+Texas Rangers,80,82,0.494,13.0,2006
+Seattle Mariners,78,84,0.481,15.0,2006
+New York Mets,97,65,0.599,--,2006
+Philadelphia Phillies,85,77,0.525,12.0,2006
+Atlanta Braves,79,83,0.488,18.0,2006
+Florida Marlins,78,84,0.481,19.0,2006
+Washington Nationals,71,91,0.438,26.0,2006
+St. Louis Cardinals,83,78,0.516,--,2006
+Houston Astros,82,80,0.506,1.5,2006
+Cincinnati Reds,80,82,0.494,3.5,2006
+Milwaukee Brewers,75,87,0.463,8.5,2006
+Pittsburgh Pirates,67,95,0.414,16.5,2006
+Chicago Cubs,66,96,0.407,17.5,2006
+San Diego Padres,88,74,0.543,--,2006
+Los Angeles Dodgers,88,74,0.543,--,2006
+San Francisco Giants,76,85,0.472,11.5,2006
+Arizona Diamondbacks,76,86,0.469,12.0,2006
+Colorado Rockies,76,86,0.469,12.0,2006
+Boston Red Sox,96,66,0.593,--,2007
+New York Yankees,94,68,0.58,2.0,2007
+Toronto Blue Jays,83,79,0.512,13.0,2007
+Baltimore Orioles,69,93,0.426,27.0,2007
+Tampa Bay Devil Rays,66,96,0.407,30.0,2007
+Cleveland Indians,96,66,0.593,--,2007
+Detroit Tigers,88,74,0.543,8.0,2007
+Minnesota Twins,79,83,0.488,17.0,2007
+Chicago White Sox,72,90,0.444,24.0,2007
+Kansas City Royals,69,93,0.426,27.0,2007
+Los Angeles Angels of Anaheim,94,68,0.58,--,2007
+Seattle Mariners,88,74,0.543,6.0,2007
+Oakland Athletics,76,86,0.469,18.0,2007
+Texas Rangers,75,87,0.463,19.0,2007
+Philadelphia Phillies,89,73,0.549,--,2007
+New York Mets,88,74,0.543,1.0,2007
+Atlanta Braves,84,78,0.519,5.0,2007
+Washington Nationals,73,89,0.451,16.0,2007
+Florida Marlins,71,91,0.438,18.0,2007
+Chicago Cubs,85,77,0.525,--,2007
+Milwaukee Brewers,83,79,0.512,2.0,2007
+St. Louis Cardinals,78,84,0.481,7.0,2007
+Houston Astros,73,89,0.451,12.0,2007
+Cincinnati Reds,72,90,0.444,13.0,2007
+Pittsburgh Pirates,68,94,0.42,17.0,2007
+Arizona Diamondbacks,90,72,0.556,--,2007
+Colorado Rockies,90,73,0.552,0.5,2007
+San Diego Padres,89,74,0.546,1.5,2007
+Los Angeles Dodgers,82,80,0.506,8.0,2007
+San Francisco Giants,71,91,0.438,19.0,2007
+Tampa Bay Rays,97,65,0.599,--,2008
+Boston Red Sox,95,67,0.586,2.0,2008
+New York Yankees,89,73,0.549,8.0,2008
+Toronto Blue Jays,86,76,0.531,11.0,2008
+Baltimore Orioles,68,93,0.422,28.5,2008
+Chicago White Sox,89,74,0.546,--,2008
+Minnesota Twins,88,75,0.54,1.0,2008
+Cleveland Indians,81,81,0.5,7.5,2008
+Kansas City Royals,75,87,0.463,13.5,2008
+Detroit Tigers,74,88,0.457,14.5,2008
+Los Angeles Angels of Anaheim,100,62,0.617,--,2008
+Texas Rangers,79,83,0.488,21.0,2008
+Oakland Athletics,75,86,0.466,24.5,2008
+Seattle Mariners,61,101,0.377,39.0,2008
+Philadelphia Phillies,92,70,0.568,--,2008
+New York Mets,89,73,0.549,3.0,2008
+Florida Marlins,84,77,0.522,7.5,2008
+Atlanta Braves,72,90,0.444,20.0,2008
+Washington Nationals,59,102,0.366,32.5,2008
+Chicago Cubs,97,64,0.602,--,2008
+Milwaukee Brewers,90,72,0.556,7.5,2008
+Houston Astros,86,75,0.534,11.0,2008
+St. Louis Cardinals,86,76,0.531,11.5,2008
+Cincinnati Reds,74,88,0.457,23.5,2008
+Pittsburgh Pirates,67,95,0.414,30.5,2008
+Los Angeles Dodgers,84,78,0.519,--,2008
+Arizona Diamondbacks,82,80,0.506,2.0,2008
+Colorado Rockies,74,88,0.457,10.0,2008
+San Francisco Giants,72,90,0.444,12.0,2008
+San Diego Padres,63,99,0.389,21.0,2008
+New York Yankees,103,59,0.636,--,2009
+Boston Red Sox,95,67,0.586,8.0,2009
+Tampa Bay Rays,84,78,0.519,19.0,2009
+Toronto Blue Jays,75,87,0.463,28.0,2009
+Baltimore Orioles,64,98,0.395,39.0,2009
+Minnesota Twins,87,76,0.534,--,2009
+Detroit Tigers,86,77,0.528,1.0,2009
+Chicago White Sox,79,83,0.488,7.5,2009
+Cleveland Indians,65,97,0.401,21.5,2009
+Kansas City Royals,65,97,0.401,21.5,2009
+Los Angeles Angels of Anaheim,97,65,0.599,--,2009
+Texas Rangers,87,75,0.537,10.0,2009
+Seattle Mariners,85,77,0.525,12.0,2009
+Oakland Athletics,75,87,0.463,22.0,2009
+Philadelphia Phillies,93,69,0.574,--,2009
+Florida Marlins,87,75,0.537,6.0,2009
+Atlanta Braves,86,76,0.531,7.0,2009
+New York Mets,70,92,0.432,23.0,2009
+Washington Nationals,59,103,0.364,34.0,2009
+St. Louis Cardinals,91,71,0.562,--,2009
+Chicago Cubs,83,78,0.516,7.5,2009
+Milwaukee Brewers,80,82,0.494,11.0,2009
+Cincinnati Reds,78,84,0.481,13.0,2009
+Houston Astros,74,88,0.457,17.0,2009
+Pittsburgh Pirates,62,99,0.385,28.5,2009
+Los Angeles Dodgers,95,67,0.586,--,2009
+Colorado Rockies,92,70,0.568,3.0,2009
+San Francisco Giants,88,74,0.543,7.0,2009
+San Diego Padres,75,87,0.463,20.0,2009
+Arizona Diamondbacks,70,92,0.432,25.0,2009
+Tampa Bay Rays,96,66,0.593,--,2010
+New York Yankees,95,67,0.586,1.0,2010
+Boston Red Sox,89,73,0.549,7.0,2010
+Toronto Blue Jays,85,77,0.525,11.0,2010
+Baltimore Orioles,66,96,0.407,30.0,2010
+Minnesota Twins,94,68,0.58,--,2010
+Chicago White Sox,88,74,0.543,6.0,2010
+Detroit Tigers,81,81,0.5,13.0,2010
+Cleveland Indians,69,93,0.426,25.0,2010
+Kansas City Royals,67,95,0.414,27.0,2010
+Texas Rangers,90,72,0.556,--,2010
+Oakland Athletics,81,81,0.5,9.0,2010
+Los Angeles Angels of Anaheim,80,82,0.494,10.0,2010
+Seattle Mariners,61,101,0.377,29.0,2010
+Philadelphia Phillies,97,65,0.599,--,2010
+Atlanta Braves,91,71,0.562,6.0,2010
+Florida Marlins,80,82,0.494,17.0,2010
+New York Mets,79,83,0.488,18.0,2010
+Washington Nationals,69,93,0.426,28.0,2010
+Cincinnati Reds,91,71,0.562,--,2010
+St. Louis Cardinals,86,76,0.531,5.0,2010
+Milwaukee Brewers,77,85,0.475,14.0,2010
+Houston Astros,76,86,0.469,15.0,2010
+Chicago Cubs,75,87,0.463,16.0,2010
+Pittsburgh Pirates,57,105,0.352,34.0,2010
+San Francisco Giants,92,70,0.568,--,2010
+San Diego Padres,90,72,0.556,2.0,2010
+Colorado Rockies,83,79,0.512,9.0,2010
+Los Angeles Dodgers,80,82,0.494,12.0,2010
+Arizona Diamondbacks,65,97,0.401,27.0,2010
+New York Yankees,97,65,0.599,--,2011
+Tampa Bay Rays,91,71,0.562,6.0,2011
+Boston Red Sox,90,72,0.556,7.0,2011
+Toronto Blue Jays,81,81,0.5,16.0,2011
+Baltimore Orioles,69,93,0.426,28.0,2011
+Detroit Tigers,95,67,0.586,--,2011
+Cleveland Indians,80,82,0.494,15.0,2011
+Chicago White Sox,79,83,0.488,16.0,2011
+Kansas City Royals,71,91,0.438,24.0,2011
+Minnesota Twins,63,99,0.389,32.0,2011
+Texas Rangers,96,66,0.593,--,2011
+Los Angeles Angels of Anaheim,86,76,0.531,10.0,2011
+Oakland Athletics,74,88,0.457,22.0,2011
+Seattle Mariners,67,95,0.414,29.0,2011
+Philadelphia Phillies,102,60,0.63,--,2011
+Atlanta Braves,89,73,0.549,13.0,2011
+Washington Nationals,80,81,0.497,21.5,2011
+New York Mets,77,85,0.475,25.0,2011
+Florida Marlins,72,90,0.444,30.0,2011
+Milwaukee Brewers,96,66,0.593,--,2011
+St. Louis Cardinals,90,72,0.556,6.0,2011
+Cincinnati Reds,79,83,0.488,17.0,2011
+Pittsburgh Pirates,72,90,0.444,24.0,2011
+Chicago Cubs,71,91,0.438,25.0,2011
+Houston Astros,56,106,0.346,40.0,2011
+Arizona Diamondbacks,94,68,0.58,--,2011
+San Francisco Giants,86,76,0.531,8.0,2011
+Los Angeles Dodgers,82,79,0.509,11.5,2011
+Colorado Rockies,73,89,0.451,21.0,2011
+San Diego Padres,71,91,0.438,23.0,2011
+New York Yankees,95,67,0.586,--,2012
+Baltimore Orioles,93,69,0.574,2.0,2012
+Tampa Bay Rays,90,72,0.556,5.0,2012
+Toronto Blue Jays,73,89,0.451,22.0,2012
+Boston Red Sox,69,93,0.426,26.0,2012
+Detroit Tigers,88,74,0.543,--,2012
+Chicago White Sox,85,77,0.525,3.0,2012
+Kansas City Royals,72,90,0.444,16.0,2012
+Cleveland Indians,68,94,0.42,20.0,2012
+Minnesota Twins,66,96,0.407,22.0,2012
+Oakland Athletics,94,68,0.58,--,2012
+Texas Rangers,93,69,0.574,1.0,2012
+Los Angeles Angels of Anaheim,89,73,0.549,5.0,2012
+Seattle Mariners,75,87,0.463,19.0,2012
+Washington Nationals,98,64,0.605,--,2012
+Atlanta Braves,94,68,0.58,4.0,2012
+Philadelphia Phillies,81,81,0.5,17.0,2012
+New York Mets,74,88,0.457,24.0,2012
+Miami Marlins,69,93,0.426,29.0,2012
+Cincinnati Reds,97,65,0.599,--,2012
+St. Louis Cardinals,88,74,0.543,9.0,2012
+Milwaukee Brewers,83,79,0.512,14.0,2012
+Pittsburgh Pirates,79,83,0.488,18.0,2012
+Chicago Cubs,61,101,0.377,36.0,2012
+Houston Astros,55,107,0.34,42.0,2012
+San Francisco Giants,94,68,0.58,--,2012
+Los Angeles Dodgers,86,76,0.531,8.0,2012
+Arizona Diamondbacks,81,81,0.5,13.0,2012
+San Diego Padres,76,86,0.469,18.0,2012
+Colorado Rockies,64,98,0.395,30.0,2012
+Boston Red Sox,97,65,0.599,--,2013
+Tampa Bay Rays,92,71,0.564,5.5,2013
+Baltimore Orioles,85,77,0.525,12.0,2013
+New York Yankees,85,77,0.525,12.0,2013
+Toronto Blue Jays,74,88,0.457,23.0,2013
+Detroit Tigers,93,69,0.574,--,2013
+Cleveland Indians,92,70,0.568,1.0,2013
+Kansas City Royals,86,76,0.531,7.0,2013
+Minnesota Twins,66,96,0.407,27.0,2013
+Chicago White Sox,63,99,0.389,30.0,2013
+Oakland Athletics,96,66,0.593,--,2013
+Texas Rangers,91,72,0.558,5.5,2013
+Los Angeles Angels of Anaheim,78,84,0.481,18.0,2013
+Seattle Mariners,71,91,0.438,25.0,2013
+Houston Astros,51,111,0.315,45.0,2013
+Atlanta Braves,96,66,0.593,--,2013
+Washington Nationals,86,76,0.531,10.0,2013
+New York Mets,74,88,0.457,22.0,2013
+Philadelphia Phillies,73,89,0.451,23.0,2013
+Miami Marlins,62,100,0.383,34.0,2013
+St. Louis Cardinals,97,65,0.599,--,2013
+Pittsburgh Pirates,94,68,0.58,3.0,2013
+Cincinnati Reds,90,72,0.556,7.0,2013
+Milwaukee Brewers,74,88,0.457,23.0,2013
+Chicago Cubs,66,96,0.407,31.0,2013
+Los Angeles Dodgers,92,70,0.568,--,2013
+Arizona Diamondbacks,81,81,0.5,11.0,2013
+San Diego Padres,76,86,0.469,16.0,2013
+San Francisco Giants,76,86,0.469,16.0,2013
+Colorado Rockies,74,88,0.457,18.0,2013
+Baltimore Orioles,96,66,0.593,--,2014
+New York Yankees,84,78,0.519,12.0,2014
+Toronto Blue Jays,83,79,0.512,13.0,2014
+Tampa Bay Rays,77,85,0.475,19.0,2014
+Boston Red Sox,71,91,0.438,25.0,2014
+Detroit Tigers,90,72,0.556,--,2014
+Kansas City Royals,89,73,0.549,1.0,2014
+Cleveland Indians,85,77,0.525,5.0,2014
+Chicago White Sox,73,89,0.451,17.0,2014
+Minnesota Twins,70,92,0.432,20.0,2014
+Los Angeles Angels of Anaheim,98,64,0.605,--,2014
+Oakland Athletics,88,74,0.543,10.0,2014
+Seattle Mariners,87,75,0.537,11.0,2014
+Houston Astros,70,92,0.432,28.0,2014
+Texas Rangers,67,95,0.414,31.0,2014
+Washington Nationals,96,66,0.593,--,2014
+Atlanta Braves,79,83,0.488,17.0,2014
+New York Mets,79,83,0.488,17.0,2014
+Miami Marlins,77,85,0.475,19.0,2014
+Philadelphia Phillies,73,89,0.451,23.0,2014
+St. Louis Cardinals,90,72,0.556,--,2014
+Pittsburgh Pirates,88,74,0.543,2.0,2014
+Milwaukee Brewers,82,80,0.506,8.0,2014
+Cincinnati Reds,76,86,0.469,14.0,2014
+Chicago Cubs,73,89,0.451,17.0,2014
+Los Angeles Dodgers,94,68,0.58,--,2014
+San Francisco Giants,88,74,0.543,6.0,2014
+San Diego Padres,77,85,0.475,17.0,2014
+Colorado Rockies,66,96,0.407,28.0,2014
+Arizona Diamondbacks,64,98,0.395,30.0,2014
+Toronto Blue Jays,93,69,0.574,--,2015
+New York Yankees,87,75,0.537,6.0,2015
+Baltimore Orioles,81,81,0.5,12.0,2015
+Tampa Bay Rays,80,82,0.494,13.0,2015
+Boston Red Sox,78,84,0.481,15.0,2015
+Kansas City Royals,95,67,0.586,--,2015
+Minnesota Twins,83,79,0.512,12.0,2015
+Cleveland Indians,81,80,0.503,13.5,2015
+Chicago White Sox,76,86,0.469,19.0,2015
+Detroit Tigers,74,87,0.46,20.5,2015
+Texas Rangers,88,74,0.543,--,2015
+Houston Astros,86,76,0.531,2.0,2015
+Los Angeles Angels of Anaheim,85,77,0.525,3.0,2015
+Seattle Mariners,76,86,0.469,12.0,2015
+Oakland Athletics,68,94,0.42,20.0,2015
+New York Mets,90,72,0.556,--,2015
+Washington Nationals,83,79,0.512,7.0,2015
+Miami Marlins,71,91,0.438,19.0,2015
+Atlanta Braves,67,95,0.414,23.0,2015
+Philadelphia Phillies,63,99,0.389,27.0,2015
+St. Louis Cardinals,100,62,0.617,--,2015
+Pittsburgh Pirates,98,64,0.605,2.0,2015
+Chicago Cubs,97,65,0.599,3.0,2015
+Milwaukee Brewers,68,94,0.42,32.0,2015
+Cincinnati Reds,64,98,0.395,36.0,2015
+Los Angeles Dodgers,92,70,0.568,--,2015
+San Francisco Giants,84,78,0.519,8.0,2015
+Arizona Diamondbacks,79,83,0.488,13.0,2015
+San Diego Padres,74,88,0.457,18.0,2015
+Colorado Rockies,68,94,0.42,24.0,2015
+Toronto Blue Jays,94,68,.580,--,2025
+New York Yankees,94,68,.580,--,2025
+Boston Red Sox,89,73,.549,5.0,2025
+Tampa Bay Rays,77,85,.475,17.0,2025
+Baltimore Orioles,75,87,.463,19.0,2025
+Cleveland Guardians,88,74,.543,--,2025
+Detroit Tigers,87,75,.537,1.0,2025
+Kansas City Royals,82,80,.506,6.0,2025
+Minnesota Twins,70,92,.432,18.0,2025
+Chicago White Sox,60,102,.370,28.0,2025
+Seattle Mariners,90,72,.556,--,2025
+Houston Astros,87,75,.537,3.0,2025
+Texas Rangers,81,81,.500,9.0,2025
+Athletics,76,86,.469,14.0,2025
+Los Angeles Angels,72,90,.444,18.0,2025
+Philadelphia Phillies,96,66,.593,--,2025
+New York Mets,83,79,.512,13.0,2025
+Miami Marlins,79,83,.488,17.0,2025
+Atlanta Braves,76,86,.469,20.0,2025
+Washington Nationals,66,96,.407,30.0,2025
+Milwaukee Brewers,97,65,.599,--,2025
+Chicago Cubs,92,70,.568,5.0,2025
+Cincinnati Reds,83,79,.512,14.0,2025
+St. Louis Cardinals,78,84,.481,19.0,2025
+Pittsburgh Pirates,71,91,.438,26.0,2025
+Los Angeles Dodgers,93,69,.574,--,2025
+San Diego Padres,90,72,.556,3.0,2025
+San Francisco Giants,81,81,.500,12.0,2025
+Arizona Diamondbacks,80,82,.494,13.0,2025
+Colorado Rockies,43,119,.265,50.0,2025

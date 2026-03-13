@@ -1,0 +1,11 @@
+Year,AL_Predicted,AL_Actual,AL_Predicted_Rank,AL_Actual_Rank,AL_Correct,AL_In_Top3,AL_In_Top10,NL_Predicted,NL_Actual,NL_Predicted_Rank,NL_Actual_Rank,NL_Correct,NL_In_Top3,NL_In_Top10,Both_Correct
+2015,Miguel Cabrera,Josh Donaldson,1,10,❌,❌,✅,Clayton Kershaw,Bryce Harper,1,10,❌,❌,✅,❌
+2016,Nelson Cruz,Mike Trout,1,4,❌,❌,✅,Paul Goldschmidt,Kris Bryant,1,11,❌,❌,❌,❌
+2017,Mike Trout,Jose Altuve,1,7,❌,❌,✅,Clayton Kershaw,Giancarlo Stanton,1,10,❌,❌,✅,❌
+2018,Giancarlo Stanton,Mookie Betts,1,7,❌,❌,✅,Paul Goldschmidt,Christian Yelich,1,4,❌,❌,✅,❌
+2019,Jose Ramirez,Mike Trout,1,6,❌,❌,✅,Christian Yelich,Cody Bellinger,1,33,❌,❌,❌,❌
+2021,Xander Bogaerts,N/A,1,99,❌,❌,❌,Francisco Lindor,Bryce Harper,1,11,❌,❌,❌,❌
+2022,Vladimir Guerrero Jr.,Aaron Judge,1,11,❌,❌,❌,Ketel Marte,Paul Goldschmidt,1,41,❌,❌,❌,❌
+2023,Rafael Devers,Shohei Ohtani,1,6,❌,❌,✅,Juan Soto,Ronald Acuna Jr.,1,25,❌,❌,❌,❌
+2024,Aaron Judge,Aaron Judge,1,1,✅,✅,✅,Shohei Ohtani,Shohei Ohtani,1,1,✅,✅,✅,✅
+TOTAL,1/9 correct,,,,11.1%,1/9,7/9,1/9 correct,,,,11.1%,1/9,4/9,1/9

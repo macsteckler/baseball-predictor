@@ -1,0 +1,5 @@
+method,top1_accuracy,top3_accuracy,top5_accuracy,top10_accuracy,description
+Baseline (3-yr avg),0.167,,,,Simple 3-year weighted average + age/team adjustments
+Enhanced ML (XGBoost),0.118,0.118,0.235,0.647,"500 features: trajectory, age curves, stability, team context"
+Ensemble,,,,,Failed to run
+Two-Stage Model,0.0,0.058823529411764705,0.23529411764705882,0.35294117647058826,Stage 1: Predict stats → Stage 2: Predict top-3 from predicted stats

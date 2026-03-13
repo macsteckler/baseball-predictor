@@ -1,0 +1,135 @@
+# MLB MVP Prediction Model Configuration
+
+# Data Collection Parameters
+data_collection:
+  start_year: 1999
+  end_year: 2024
+  
+  # Qualification thresholds
+  min_plate_appearances: 502  # For hitters
+  min_innings_pitched: 162    # For pitchers
+  
+  # MVP voting - typically top 10 finishers are recorded
+  mvp_top_finishers: 10
+
+# Data Processing
+data_processing:
+  handle_multi_team: true  # Combine stats for players on multiple teams
+  exclude_2020: false      # Whether to exclude shortened 2020 season
+  
+# Feature Engineering
+features:
+  # Universal features
+  universal:
+    - WAR
+    - team_wins
+    - team_win_pct
+    - playoff_appearance
+    - division_finish
+    - player_type  # Hitter or Pitcher
+    
+  # Hitter-specific features
+  hitter:
+    - AVG
+    - HR
+    - RBI
+    - R
+    - H
+    - OPS
+    - OPS_plus
+    - SB
+    - wRC_plus
+    - wOBA
+    
+  # Pitcher-specific features
+  pitcher:
+    - W
+    - ERA
+    - SO
+    - IP
+    - WHIP
+    - FIP
+    - ERA_plus
+    - K_per_9
+    - BB_per_9
+    
+  # Derived features
+  derived:
+    - is_league_leader_WAR
+    - is_league_leader_primary_stat  # HR/RBI for hitters, W/ERA for pitchers
+    - round_number_flags
+    - triple_crown_contender
+    - team_success_delta
+
+# Model Training
+model_training:
+  # Time-series split (no random splitting)
+  train_start_year: 1999
+  train_end_year: 2018
+  
+  validation_start_year: 2019
+  validation_end_year: 2021
+  
+  test_start_year: 2022
+  test_end_year: 2024
+  
+  # Target variable
+  target: top3_finish  # Binary: 1 if finished top 3 in MVP voting, 0 otherwise
+  
+  # Class imbalance handling
+  use_class_weights: true
+  
+  # Feature scaling
+  standardize_features: true
+  
+  # Random state for reproducibility
+  random_state: 42
+
+# Model Hyperparameters
+models:
+  logistic_regression:
+    penalty: l2
+    C: 1.0
+    max_iter: 1000
+    class_weight: balanced
+    
+  random_forest:
+    n_estimators: 200
+    max_depth: 15
+    min_samples_split: 5
+    min_samples_leaf: 2
+    class_weight: balanced
+    n_jobs: -1
+    
+  xgboost:
+    n_estimators: 200
+    learning_rate: 0.05
+    max_depth: 6
+    min_child_weight: 3
+    subsample: 0.8
+    colsample_bytree: 0.8
+    scale_pos_weight: 10  # Handle class imbalance
+
+# Evaluation
+evaluation:
+  metrics:
+    - top_k_accuracy  # k=3 for top-3 prediction
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+  
+  top_k: 3  # For top-k accuracy metric
+  
+# Output paths
+output:
+  processed_data: data/processed/mvp_dataset.csv
+  feature_importance: data/results/feature_importance.csv
+  model_comparison: data/results/model_comparison.csv
+  predictions: data/results/predictions.csv
+  
+  # Saved models
+  logistic_model: models/logistic_regression.pkl
+  random_forest_model: models/random_forest.pkl
+  xgboost_model: models/xgboost.pkl
+

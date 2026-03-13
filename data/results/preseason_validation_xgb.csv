@@ -1,0 +1,10 @@
+year,total_players,actual_winners,al_winner,al_winner_pred_rank,al_top1,al_top3,al_top5,al_top10,nl_winner,nl_winner_pred_rank,nl_top1,nl_top3,nl_top5,nl_top10
+2015,164,2,Josh Donaldson,10,0,0,0,1,Bryce Harper,10,0,0,0,1
+2016,162,2,Mike Trout,4,0,0,1,1,Kris Bryant,99,0,0,0,0
+2017,154,2,Jose Altuve,7,0,0,0,1,Giancarlo Stanton,10,0,0,0,1
+2018,142,2,Mookie Betts,7,0,0,0,1,Christian Yelich,4,0,0,1,1
+2019,144,2,Mike Trout,6,0,0,0,1,Cody Bellinger,99,0,0,0,0
+2021,111,1,,0,0,0,0,0,Bryce Harper,99,0,0,0,0
+2022,124,2,Aaron Judge,99,0,0,0,0,Paul Goldschmidt,99,0,0,0,0
+2023,120,2,Shohei Ohtani,6,0,0,0,1,Ronald Acuna Jr.,99,0,0,0,0
+2024,124,2,Aaron Judge,1,1,1,1,1,Shohei Ohtani,1,1,1,1,1
